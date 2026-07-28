@@ -1,0 +1,7 @@
+/home/ubuntu/github-actions-ci/src/test/java/com/devops/cicd/CicdApplicationMainTest.java
+/home/ubuntu/github-actions-ci/src/test/java/com/devops/cicd/CicdApplicationTest.java
+/home/ubuntu/github-actions-ci/src/test/java/com/devops/cicd/CicdApplicationTests.java
+/home/ubuntu/github-actions-ci/src/test/java/com/devops/cicd/service/ItemServiceTest.java
+/home/ubuntu/github-actions-ci/src/test/java/com/devops/cicd/validation/ItemCreateRequestValidationTest.java
+/home/ubuntu/github-actions-ci/src/test/java/com/devops/cicd/web/ItemControllerTest.java
+/home/ubuntu/github-actions-ci/src/test/java/com/devops/cicd/web/error/GlobalExceptionHandlerTest.java

@@ -1,0 +1,8 @@
+/home/ubuntu/github-actions-ci/src/main/java/com/devops/cicd/CicdApplication.java
+/home/ubuntu/github-actions-ci/src/main/java/com/devops/cicd/domain/Item.java
+/home/ubuntu/github-actions-ci/src/main/java/com/devops/cicd/dto/ItemCreateRequest.java
+/home/ubuntu/github-actions-ci/src/main/java/com/devops/cicd/dto/ItemResponse.java
+/home/ubuntu/github-actions-ci/src/main/java/com/devops/cicd/repository/ItemRepository.java
+/home/ubuntu/github-actions-ci/src/main/java/com/devops/cicd/service/ItemService.java
+/home/ubuntu/github-actions-ci/src/main/java/com/devops/cicd/web/ItemController.java
+/home/ubuntu/github-actions-ci/src/main/java/com/devops/cicd/web/error/GlobalExceptionHandler.java
